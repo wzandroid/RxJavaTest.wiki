@@ -1,0 +1,2 @@
+Welcome to the RxJavaTest wiki!
+behavior model主要是对自定义behavior的demo例子，其中mainActivity中穿插了对MDv28中的新控件的使用
